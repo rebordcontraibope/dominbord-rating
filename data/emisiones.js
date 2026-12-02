@@ -111,7 +111,7 @@ window.DOMINGO_DATA = {
       "youtube": "",
       "estado": "confirmado",
       "fuentes": [
-        "television.com.ar"
+        "poneleshow"
       ],
       "competencia": [
         {
