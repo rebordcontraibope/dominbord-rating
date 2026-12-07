@@ -135,6 +135,38 @@ window.DOMINGO_DATA = {
           "rating": 0.3
         }
       ]
+    },
+    {
+      "numero": 4,
+      "fecha": "2026-12-06",
+      "rating": 0.5,
+      "youtube": "",
+      "estado": "provisorio",
+      "fuentes": [
+        "television.com.ar"
+      ],
+      "competencia": [
+        {
+          "canal": "Telefe",
+          "programa": "MasterChef Celebrity",
+          "rating": null
+        },
+        {
+          "canal": "eltrece",
+          "programa": "El mundo del espectáculo",
+          "rating": 2.6
+        },
+        {
+          "canal": "elnueve",
+          "programa": "Fútbol sin manchas",
+          "rating": null
+        },
+        {
+          "canal": "TV Pública",
+          "programa": "Hay música siempre",
+          "rating": 0.3
+        }
+      ]
     }
   ]
 };
